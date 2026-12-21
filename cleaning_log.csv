@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_before,rows_after
+Exact duplicate rows,1133,Dropped extra copy,340249,339116
+Inconsistent city spellings,102281,Mapped to 4 names,339116,339116
+UTC and IST mixed,102044,Converted legacy_pos to IST,339116,339116
+Same order ID from two systems,2569,Kept the app row,339116,336547
+Test orders,900,Removed is_test rows,336547,335647
+Refunds as negative rows,10005,Moved onto original order,335647,325642
